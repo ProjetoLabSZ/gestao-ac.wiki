@@ -39,6 +39,7 @@ Para este projeto, dividimos as responsabilidades em papéis estratégicos de de
 
 Use o menu lateral para acessar as seções detalhadas:
 
-1.  **[Regras de Negócio & Equivalências](link-da-pagina-2):** Entenda como as horas são calculadas com base no regulamento.
-2.  **[Roadmap & Milestones](https://github.com/ProjetoLabSZ/gestao-ac/wiki/Roadmap-de-Desenvolvimento):** Veja os nossos marcos e o que estamos desenvolvendo agora.
-3.  **[Guia de Contribuição](link-pro-readme):** Padrões de commit e como rodar o projeto localmente.
+1.  **[Regras de Negócio e Tabela de Equivalências](https://github.com/ProjetoLabSZ/gestao-ac/wiki/1.-Regras-de-Neg%C3%B3cio-e-Tabela-de-Equival%C3%AAncia):** Entenda como as horas são calculadas com base no regulamento.
+2.  **[Guia de Contribuição e Setup Local](https://github.com/ProjetoLabSZ/gestao-ac/wiki/2.-Guia-de-Contribui%C3%A7%C3%A3o-&-Setup-Local):** Padrões de commit e como rodar o projeto localmente.
+3.  **[Roadmap de Desenvolvimento](https://github.com/ProjetoLabSZ/gestao-ac/wiki/Roadmap-de-Desenvolvimento):** Veja os nossos marcos e o que estamos desenvolvendo agora.
+
